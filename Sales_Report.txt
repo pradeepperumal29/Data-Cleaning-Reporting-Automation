@@ -1,0 +1,18 @@
+
+DATA CLEANING AND REPORTING AUTOMATION
+
+Total Sales: Rs. 230000.00
+
+Total Quantity Sold: 11
+
+Best Selling Product: Tablet
+
+City Wise Sales:
+City
+Chennai       150000.0
+Coimbatore     25000.0
+Madurai        55000.0
+
+Missing Values: 0
+
+Duplicate Rows: 0
